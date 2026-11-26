@@ -1,0 +1,1052 @@
+[
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "original",
+    "method": "rules",
+    "seconds": 0.0128
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "original",
+    "method": "adaptive-rules",
+    "seconds": 0.0113
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "original",
+    "method": "hybrid",
+    "seconds": 0.1482
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "rigid-shuffle",
+    "method": "rules",
+    "seconds": 0.0108
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "rigid-shuffle",
+    "method": "adaptive-rules",
+    "seconds": 0.0101
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "rigid-shuffle",
+    "method": "hybrid",
+    "seconds": 0.1351
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "smaller-room",
+    "method": "rules",
+    "seconds": 0.0111
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "smaller-room",
+    "method": "adaptive-rules",
+    "seconds": 0.0108
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "smaller-room",
+    "method": "hybrid",
+    "seconds": 0.1488
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "larger-room",
+    "method": "rules",
+    "seconds": 0.0106
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "larger-room",
+    "method": "adaptive-rules",
+    "seconds": 0.0111
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "larger-room",
+    "method": "hybrid",
+    "seconds": 0.1528
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "move-chair",
+    "method": "rules",
+    "seconds": 0.0101
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "move-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0123
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "move-chair",
+    "method": "hybrid",
+    "seconds": 0.1435
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "resize-chair",
+    "method": "rules",
+    "seconds": 0.0106
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "resize-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0116
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "resize-chair",
+    "method": "hybrid",
+    "seconds": 0.1786
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "slat-chair",
+    "method": "rules",
+    "seconds": 0.0113
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "slat-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0119
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "slat-chair",
+    "method": "hybrid",
+    "seconds": 0.1434
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "tall-chair",
+    "method": "rules",
+    "seconds": 0.0111
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "tall-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0111
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "tall-chair",
+    "method": "hybrid",
+    "seconds": 0.1466
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "stool",
+    "method": "rules",
+    "seconds": 0.0102
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "stool",
+    "method": "adaptive-rules",
+    "seconds": 0.0106
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "stool",
+    "method": "hybrid",
+    "seconds": 0.14
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "table",
+    "method": "rules",
+    "seconds": 0.0102
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "table",
+    "method": "adaptive-rules",
+    "seconds": 0.0101
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "table",
+    "method": "hybrid",
+    "seconds": 0.1498
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "crate",
+    "method": "rules",
+    "seconds": 0.0089
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "crate",
+    "method": "adaptive-rules",
+    "seconds": 0.0094
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "crate",
+    "method": "hybrid",
+    "seconds": 0.1445
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "stretch-room",
+    "method": "rules",
+    "seconds": 0.0104
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "stretch-room",
+    "method": "adaptive-rules",
+    "seconds": 0.0115
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "stretch-room",
+    "method": "hybrid",
+    "seconds": 0.1568
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "wider-window",
+    "method": "rules",
+    "seconds": 0.0122
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "wider-window",
+    "method": "adaptive-rules",
+    "seconds": 0.011
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "wider-window",
+    "method": "hybrid",
+    "seconds": 0.1418
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.99807,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "child-chair",
+    "method": "rules",
+    "seconds": 0.0105
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "child-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0108
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "child-chair",
+    "method": "hybrid",
+    "seconds": 0.1412
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.98775,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "high-chair",
+    "method": "rules",
+    "seconds": 0.0108
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "high-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0117
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "high-chair",
+    "method": "hybrid",
+    "seconds": 0.142
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "wide-chair",
+    "method": "rules",
+    "seconds": 0.0126
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "wide-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0133
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "wide-chair",
+    "method": "hybrid",
+    "seconds": 0.145
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.9772,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "shelf",
+    "method": "rules",
+    "seconds": 0.0116
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.9772,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "shelf",
+    "method": "adaptive-rules",
+    "seconds": 0.0112
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "shelf",
+    "method": "hybrid",
+    "seconds": 0.1484
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.98594,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "nightstand",
+    "method": "rules",
+    "seconds": 0.0103
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "nightstand",
+    "method": "adaptive-rules",
+    "seconds": 0.0102
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "nightstand",
+    "method": "hybrid",
+    "seconds": 0.16
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.98104,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "steps",
+    "method": "rules",
+    "seconds": 0.0098
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "steps",
+    "method": "adaptive-rules",
+    "seconds": 0.009
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "steps",
+    "method": "hybrid",
+    "seconds": 0.1395
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "pedestal-chair",
+    "method": "rules",
+    "seconds": 0.0113
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.9867,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "pedestal-chair",
+    "method": "adaptive-rules",
+    "seconds": 0.0107
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "pedestal-chair",
+    "method": "hybrid",
+    "seconds": 0.1403
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "armchair",
+    "method": "rules",
+    "seconds": 0.0116
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "armchair",
+    "method": "adaptive-rules",
+    "seconds": 0.0129
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "armchair",
+    "method": "hybrid",
+    "seconds": 0.1716
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "bench",
+    "method": "rules",
+    "seconds": 0.0098
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "bench",
+    "method": "adaptive-rules",
+    "seconds": 0.0097
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "bench",
+    "method": "hybrid",
+    "seconds": 0.1666
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "lectern",
+    "method": "rules",
+    "seconds": 0.0107
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "lectern",
+    "method": "adaptive-rules",
+    "seconds": 0.0107
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": null,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "lectern",
+    "method": "hybrid",
+    "seconds": 0.1712
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "independent-narrow",
+    "method": "rules",
+    "seconds": 0.0095
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.9825,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "independent-narrow",
+    "method": "adaptive-rules",
+    "seconds": 0.008
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "independent-narrow",
+    "method": "hybrid",
+    "seconds": 0.1531
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "independent-wide",
+    "method": "rules",
+    "seconds": 0.01
+  },
+  {
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.9876,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "scene": "independent-wide",
+    "method": "adaptive-rules",
+    "seconds": 0.0088
+  },
+  {
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "scene": "independent-wide",
+    "method": "hybrid",
+    "seconds": 0.1431
+  }
+]

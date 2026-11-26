@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>房间识别 · 第 09 题</title><style>
+*{box-sizing:border-box}body{margin:0;color:#173638;font:16px/1.55 "Microsoft YaHei",sans-serif;background:#f4f3ed}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,320px);min-height:100vh}section{padding:26px 4vw}aside{padding:24px;background:#fff;border-left:1px solid #d8ded9}h1{margin:0;font-size:29px}h2{font-size:18px}canvas{width:100%;height:70vh;touch-action:none}button,select{font:inherit;border:1px solid #a6bcb8;background:white;border-radius:5px;padding:5px 9px;cursor:pointer;margin:3px}button[aria-pressed=true]{background:#204e50;color:white}small{color:#546b6d}#detail{overflow-wrap:anywhere}label{display:block;margin:12px 0}@media(max-width:720px){main{grid-template-columns:1fr}canvas{height:48vh}aside{border:0}}</style>
+<main><section><h1>只看几何的房间识别</h1><small>第 09 题 · 拖动旋转，滚轮缩放，点击选择物体</small><canvas id="scene"></canvas><div id="buttons"></div></section><aside><h2>几何证据</h2><div id="detail"></div><label><input id="isolate" type="checkbox"> 仅显示选中物体</label><label><input id="walls" type="checkbox" checked> 显示墙体</label><label>选择部件 <select id="part"></select></label></aside></main>
+<script>
+const data=__DATA__,canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+const names={'chair':'椅子','wall':'墙','window':'窗户','picture frame':'画框','door':'门','floor':'地板','unknown':'未知'};
+const roles={'body':'主体','wall body':'墙体','slab':'地板','frame jamb':'门框侧柱','frame head':'门框横梁','door leaf':'门扇','door hardware':'门把手','outer frame':'外框','pane':'窗面板','inset panel':'画芯','lower supports':'下部支撑','seat region':'座面区域','upper back region':'椅背区域'};
+const flat=data.flatMap(x=>x.tris.flat()),center=[0,1,2].map(i=>(Math.max(...flat.map(p=>p[i]))+Math.min(...flat.map(p=>p[i])))/2);
+let yaw=-.24,pitch=.30,zoom=1,selected=data.findIndex(x=>x.object.class==='chair'),hits=[],drag=null,filter=null; if(selected<0)selected=0;
+function draw(){const w=canvas.clientWidth,h=canvas.clientHeight,k=devicePixelRatio;canvas.width=w*k;canvas.height=h*k;ctx.scale(k,k);const focus=isolate.checked?data[selected].tris.flat():null;
+const extent=focus?[0,1,2].map(i=>[Math.min(...focus.map(p=>p[i])),Math.max(...focus.map(p=>p[i]))]):null;
+const pivot=extent?extent.map(e=>(e[0]+e[1])/2):center;
+const size=extent?Math.max(.1,...extent.map(e=>e[1]-e[0]))*1.6:6.4;
+const scale=Math.min(w,h)*zoom/size;let faces=[];
+data.forEach((item,i)=>{if(isolate.checked&&i!==selected||!walls.checked&&item.object.class==='wall')return;
+const ids=item.object.regions.flatMap(r=>r.faces);
+item.tris.forEach((t,j)=>{let p=t.map(v=>{let [x,y,z]=v.map((a,n)=>a-pivot[n]);let a=x*Math.cos(yaw)-z*Math.sin(yaw),b=x*Math.sin(yaw)+z*Math.cos(yaw);return [w/2+a*scale,h/2-(y*Math.cos(pitch)-b*Math.sin(pitch))*scale,y*Math.sin(pitch)+b*Math.cos(pitch)]});faces.push({p,i,z:p.reduce((s,v)=>s+v[2],0),color:item.color,dim:(selected!==i||filter&&!filter.has(ids[j]))})})});faces.sort((a,b)=>a.z-b.z);hits=faces;
+for(const f of faces){let path=new Path2D();f.p.forEach((p,i)=>i?path.lineTo(p[0],p[1]):path.moveTo(p[0],p[1]));path.closePath();f.path=path;ctx.fillStyle=f.color;ctx.globalAlpha=f.dim?.56:1;ctx.fill(path);ctx.strokeStyle=f.dim?'#657674':'#244950';ctx.lineWidth=.4;ctx.stroke(path)}ctx.globalAlpha=1}
+function choose(i){selected=i;filter=null;const o=data[i].object,e=o.evidence;buttons.replaceChildren(...data.map((x,j)=>{let b=document.createElement('button');b.textContent=x.object.id+' '+names[x.object.class];b.setAttribute('aria-pressed',i===j);b.onclick=()=>choose(j);return b}));
+const items=[['全部',null],...o.regions.map(r=>[(roles[r.role]||r.role)+' '+r.id,r.faces]),...Object.entries(o.part_regions||{}).map(([k,v])=>[roles[k]||k.replace('support ','椅脚 '),v])];part.replaceChildren(...items.map(([s],j)=>new Option(s,j)));part.onchange=()=>{filter=items[part.value][1]?new Set(items[part.value][1]):null;draw()};
+let s=o.id+' · '+names[o.class]+'<p>所属 '+(o.host==='room-1'?'房间 1':o.host)+'</p>';if(e.rays)s+='<p>框内射线命中宿主墙 '+e.wall_hits+' / '+e.rays+'</p>';let scores=e.cosine_scores||e.frame_scores||e.leaf_scores;if(scores)s+='<p>OpenShape 形状相似度</p>'+Object.entries(scores).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>(names[k]||k)+'　'+v.toFixed(4)).join('<br>');if(o.class==='unknown')s+='<p>几何或形状证据不足以归入目标类别。</p>';detail.innerHTML=s;draw()}
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY,e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.008;pitch=Math.max(-1.4,Math.min(1.4,pitch+(e.clientY-drag[1])*.008));drag[0]=e.clientX;drag[1]=e.clientY;draw()};
+canvas.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag[2],e.clientY-drag[3])<4){let b=canvas.getBoundingClientRect();let f=hits.slice().reverse().find(f=>ctx.isPointInPath(f.path,(e.clientX-b.left)*devicePixelRatio,(e.clientY-b.top)*devicePixelRatio));if(f)choose(f.i)}drag=null};
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.max(.35,Math.min(4,zoom*Math.exp(-.001*e.deltaY)));draw()};isolate.onchange=walls.onchange=draw;window.onresize=draw;choose(selected);
+</script></html>

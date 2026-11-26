@@ -1,0 +1,26 @@
+{
+  "upstream_commit": "70dbc29fa30520cb78b4982de671f90600c08685",
+  "comparisons": [
+    {
+      "fixture": -1,
+      "upstream_top": "chair",
+      "aligned_top": "chair",
+      "local_top": "chair",
+      "max_cosine_difference_fixed_start": 3.795185088972808e-07
+    },
+    {
+      "fixture": -3,
+      "upstream_top": "picture frame",
+      "aligned_top": "picture frame",
+      "local_top": "picture frame",
+      "max_cosine_difference_fixed_start": 4.2362117766425733e-07
+    },
+    {
+      "fixture": -5,
+      "upstream_top": "picture frame",
+      "aligned_top": "picture frame",
+      "local_top": "picture frame",
+      "max_cosine_difference_fixed_start": 4.732818603414568e-07
+    }
+  ]
+}
