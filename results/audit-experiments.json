@@ -1,0 +1,3972 @@
+{
+  "fixed_partition_classification": [
+    {
+      "scene": "original",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.018046,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "original",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009959,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "original",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.133845,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "rigid-shuffle",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009637,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "rigid-shuffle",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.010122,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "rigid-shuffle",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.124812,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "smaller-room",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009628,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "smaller-room",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009264,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "smaller-room",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.129416,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "larger-room",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009705,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "larger-room",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009328,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "larger-room",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.126781,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "move-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009696,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "move-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009573,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "move-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.132026,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "resize-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.00901,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "resize-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009072,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "resize-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.130987,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "slat-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.009963,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "slat-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.009981,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "slat-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.123447,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "tall-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.009487,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "tall-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.00959,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "tall-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.129653,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "stool",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.0093,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "stool",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.009907,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "stool",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.123683,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "table",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.009497,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "table",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.008725,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "table",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.122442,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "crate",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 12,
+      "seconds": 0.007724,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "crate",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 12,
+      "seconds": 0.007349,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "crate",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 12,
+      "seconds": 0.120923,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "stretch-room",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009571,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "stretch-room",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.010898,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "stretch-room",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.124979,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "wider-window",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009474,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "wider-window",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.009354,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "wider-window",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 176,
+      "seconds": 0.130267,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "child-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "unknown",
+      "faces": 96,
+      "seconds": 0.009707,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99807,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "child-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.011668,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "child-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.127068,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "high-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "unknown",
+      "faces": 96,
+      "seconds": 0.009154,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98775,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "high-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.009553,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "high-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.132459,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "wide-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.010939,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "wide-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.011909,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "wide-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 96,
+      "seconds": 0.132512,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "shelf",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "chair",
+      "faces": 60,
+      "seconds": 0.010375,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.9772,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "shelf",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "chair",
+      "faces": 60,
+      "seconds": 0.010624,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.9772,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "shelf",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 60,
+      "seconds": 0.128744,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "nightstand",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "chair",
+      "faces": 36,
+      "seconds": 0.009902,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98594,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "nightstand",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.00907,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "nightstand",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.123925,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "steps",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "chair",
+      "faces": 36,
+      "seconds": 0.009148,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98104,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "steps",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.008349,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "steps",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.123429,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "pedestal-chair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 48,
+      "seconds": 0.009462,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "pedestal-chair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "unknown",
+      "faces": 48,
+      "seconds": 0.009605,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.9867,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "pedestal-chair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 48,
+      "seconds": 0.12588,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "armchair",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 120,
+      "seconds": 0.010902,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "armchair",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 120,
+      "seconds": 0.012419,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "armchair",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 120,
+      "seconds": 0.127236,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "bench",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.0086,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "bench",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.008489,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "bench",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 36,
+      "seconds": 0.138367,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "lectern",
+      "method": "rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 48,
+      "seconds": 0.009671,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "lectern",
+      "method": "adaptive-rules",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 48,
+      "seconds": 0.00962,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "lectern",
+      "method": "openshape-fixed-partition",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "faces": 48,
+      "seconds": 0.129584,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": null,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "independent-narrow",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 48,
+      "seconds": 0.008529,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "independent-narrow",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "unknown",
+      "faces": 48,
+      "seconds": 0.008609,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.9825,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "independent-narrow",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 48,
+      "seconds": 0.125994,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "independent-wide",
+      "method": "rules",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 48,
+      "seconds": 0.007814,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    },
+    {
+      "scene": "independent-wide",
+      "method": "adaptive-rules",
+      "expected": "chair",
+      "predicted": "unknown",
+      "faces": 48,
+      "seconds": 0.007337,
+      "correct_instances": 7,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.9876,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ]
+    },
+    {
+      "scene": "independent-wide",
+      "method": "openshape-fixed-partition",
+      "expected": "chair",
+      "predicted": "chair",
+      "faces": 48,
+      "seconds": 0.130294,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ]
+    }
+  ],
+  "exploratory_diagnostics": [
+    {
+      "scene": "official-shelf-0.02m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99092,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "chair",
+            "window"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.132449
+    },
+    {
+      "scene": "official-shelf-0.02m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.157069
+    },
+    {
+      "scene": "official-shelf-0.02m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99092,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "chair",
+            "window"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.196147
+    },
+    {
+      "scene": "official-shelf-0.06m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        },
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.154551
+    },
+    {
+      "scene": "official-shelf-0.06m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.16752
+    },
+    {
+      "scene": "official-shelf-0.06m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        },
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.20312
+    },
+    {
+      "scene": "official-nightstand-0.02m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99084,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 36
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "cabinet"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.134331
+    },
+    {
+      "scene": "official-nightstand-0.02m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.169497
+    },
+    {
+      "scene": "official-nightstand-0.02m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99084,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 36
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "cabinet"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.193421
+    },
+    {
+      "scene": "official-nightstand-0.06m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        },
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.159937
+    },
+    {
+      "scene": "official-nightstand-0.06m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.155944
+    },
+    {
+      "scene": "official-nightstand-0.06m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        },
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.185881
+    },
+    {
+      "scene": "official-table-0.02m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99082,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.125654
+    },
+    {
+      "scene": "official-table-0.02m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99082,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.124052
+    },
+    {
+      "scene": "official-table-0.02m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99082,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.16087
+    },
+    {
+      "scene": "official-table-0.06m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "stool",
+            "cabinet"
+          ]
+        },
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.160199
+    },
+    {
+      "scene": "official-table-0.06m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.99082,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 176,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.136675
+    },
+    {
+      "scene": "official-table-0.06m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "stool",
+            "cabinet"
+          ]
+        },
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 176
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "sofa"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                6
+              ],
+              [
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                6,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.194324
+    },
+    {
+      "scene": "pedestal-shelf-0.02m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.987,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "window",
+            "cabinet",
+            "picture frame"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.124578
+    },
+    {
+      "scene": "pedestal-shelf-0.02m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                11,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                11,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.154657
+    },
+    {
+      "scene": "pedestal-shelf-0.02m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.987,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "window",
+            "cabinet",
+            "picture frame"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                11,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                11,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.180275
+    },
+    {
+      "scene": "pedestal-shelf-0.06m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.168433
+    },
+    {
+      "scene": "pedestal-shelf-0.06m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.158486
+    },
+    {
+      "scene": "pedestal-shelf-0.06m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "cabinet",
+            "picture frame",
+            "wall"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.184446
+    },
+    {
+      "scene": "pedestal-nightstand-0.02m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98689,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 36
+          },
+          "top_shape_classes": [
+            "table",
+            "box",
+            "chair"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.122421
+    },
+    {
+      "scene": "pedestal-nightstand-0.02m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.154395
+    },
+    {
+      "scene": "pedestal-nightstand-0.02m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 8,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98689,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 36
+          },
+          "top_shape_classes": [
+            "table",
+            "box",
+            "chair"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.198847
+    },
+    {
+      "scene": "pedestal-nightstand-0.06m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.156697
+    },
+    {
+      "scene": "pedestal-nightstand-0.06m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.158313
+    },
+    {
+      "scene": "pedestal-nightstand-0.06m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 36
+          },
+          "top_shape_classes": [
+            "box",
+            "cabinet",
+            "table"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.182
+    },
+    {
+      "scene": "pedestal-table-0.02m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 7,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98686,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.126622
+    },
+    {
+      "scene": "pedestal-table-0.02m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 7,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98686,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.130307
+    },
+    {
+      "scene": "pedestal-table-0.02m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 7,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98686,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.16121
+    },
+    {
+      "scene": "pedestal-table-0.06m",
+      "method": "legacy",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "stool",
+            "cabinet"
+          ]
+        }
+      ],
+      "partition_comparisons": [],
+      "seconds": 0.159455
+    },
+    {
+      "scene": "pedestal-table-0.06m",
+      "method": "geometry-partition",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": false,
+      "furniture_labels_and_boundaries_exact": false,
+      "correct_instances": 7,
+      "expected_instances": 9,
+      "predicted_instances": 8,
+      "surface_accuracy": 0.98686,
+      "host_walls_correct": 3,
+      "chair_room_correct": false,
+      "furniture_output": [
+        "unknown"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "7": 48,
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "chair",
+            "stool"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": true,
+            "selected": true
+          }
+        ]
+      ],
+      "seconds": 0.136545
+    },
+    {
+      "scene": "pedestal-table-0.06m",
+      "method": "hybrid",
+      "family": "mixed-neighbors",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 9,
+      "expected_instances": 9,
+      "predicted_instances": 9,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "furniture_predictions": [
+        {
+          "class": "chair",
+          "faces_by_reference_instance": {
+            "7": 48
+          },
+          "top_shape_classes": [
+            "chair",
+            "stool",
+            "wall"
+          ]
+        },
+        {
+          "class": "unknown",
+          "faces_by_reference_instance": {
+            "8": 60
+          },
+          "top_shape_classes": [
+            "table",
+            "stool",
+            "cabinet"
+          ]
+        }
+      ],
+      "partition_comparisons": [
+        [
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10
+              ],
+              [
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": true
+          },
+          {
+            "groups": [
+              [
+                7,
+                8,
+                9,
+                10,
+                15,
+                16,
+                17,
+                18,
+                19
+              ]
+            ],
+            "weakest_margin": null,
+            "valid": false,
+            "selected": false
+          }
+        ]
+      ],
+      "seconds": 0.184313
+    },
+    {
+      "scene": "scale-x-1.6",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.1249
+    },
+    {
+      "scene": "scale-x-1.6",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.124729
+    },
+    {
+      "scene": "scale-x-1.6",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.129551
+    },
+    {
+      "scene": "scale-y-0.8",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.129871
+    },
+    {
+      "scene": "scale-y-0.8",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.127811
+    },
+    {
+      "scene": "scale-y-0.8",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.138417
+    },
+    {
+      "scene": "scale-y-1.25",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.12808
+    },
+    {
+      "scene": "scale-y-1.25",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.136673
+    },
+    {
+      "scene": "scale-y-1.25",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.126524
+    },
+    {
+      "scene": "scale-z-1.6",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.134413
+    },
+    {
+      "scene": "scale-z-1.6",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.127933
+    },
+    {
+      "scene": "scale-z-1.6",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.125197
+    },
+    {
+      "scene": "drop-faces-floor",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.12959
+    },
+    {
+      "scene": "drop-faces-floor",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.135837
+    },
+    {
+      "scene": "drop-faces-floor",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.126995
+    },
+    {
+      "scene": "drop-faces-window-wall",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.13167
+    },
+    {
+      "scene": "drop-faces-window-wall",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.127741
+    },
+    {
+      "scene": "drop-faces-window-wall",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.131362
+    },
+    {
+      "scene": "drop-faces-chair",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.129364
+    },
+    {
+      "scene": "drop-faces-chair",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.132918
+    },
+    {
+      "scene": "drop-faces-chair",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.127959
+    },
+    {
+      "scene": "vertex-noise-\u00b11mm",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.131607
+    },
+    {
+      "scene": "vertex-noise-\u00b11mm",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.124364
+    },
+    {
+      "scene": "vertex-noise-\u00b11mm",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.131653
+    },
+    {
+      "scene": "vertex-noise-\u00b15mm",
+      "method": "legacy",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.126853
+    },
+    {
+      "scene": "vertex-noise-\u00b15mm",
+      "method": "geometry-partition",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.130906
+    },
+    {
+      "scene": "vertex-noise-\u00b15mm",
+      "method": "hybrid",
+      "family": "geometry-perturbation",
+      "furniture_boundaries_exact": true,
+      "furniture_labels_and_boundaries_exact": true,
+      "correct_instances": 8,
+      "expected_instances": 8,
+      "predicted_instances": 8,
+      "surface_accuracy": 1.0,
+      "host_walls_correct": 3,
+      "chair_room_correct": true,
+      "furniture_output": [
+        "chair"
+      ],
+      "seconds": 0.126694
+    }
+  ]
+}
