@@ -40,7 +40,9 @@ def split_chair(t):
     }
 
 
-def identify(raw, encoder=None, adaptive_rules=False):
+def identify(
+    raw, encoder=None, adaptive_rules=False, compare_groups=True, geometry_split=False
+):
     t, source, origin, rot = frame(raw)
     parts = shells(t)
     parts.sort(key=lambda ids: tuple(box(t[ids])[0].round(5)))
@@ -177,16 +179,27 @@ def identify(raw, encoder=None, adaptive_rules=False):
         if encoder:
             evidence["frame_scores"] = encoder.score(t[parts[i]])
         add(kind, roles, wall_ids[w], evidence)
-    # Nearby shells form a candidate piece of furniture even if exported separately.
-    while remaining():
-        group = [remaining()[0]]
-        queue = group.copy()
-        while queue:
-            i = queue.pop()
-            for j in remaining():
-                if j not in group and gap(t[parts[i]], t[parts[j]]) < 0.012 * span:
-                    group.append(j)
-                    queue.append(j)
+    from grouping import partitions
+
+    score_cache = {}
+
+    def group_score(key):
+        if key not in score_cache:
+            score_cache[key] = encoder.score(t[np.concatenate([parts[i] for i in key])])
+        return score_cache[key]
+
+    groups = partitions(
+        t,
+        parts,
+        remaining(),
+        span,
+        ground,
+        h,
+        encoder if compare_groups else None,
+        group_score,
+        geometry_split,
+    )
+    for group, trials in groups:
         ids = np.concatenate([parts[i] for i in group])
         geom = t[ids]
         center, size = box(geom)
@@ -198,7 +211,7 @@ def identify(raw, encoder=None, adaptive_rules=False):
             and np.all(g_hi[[0, 2]] <= floor_hi[[0, 2]] + 0.002 * span)
         )
         if encoder:
-            scores = encoder.score(geom)
+            scores = group_score(tuple(group))
             ranking = sorted(scores, key=scores.get, reverse=True)
             chair = (
                 supported
@@ -237,6 +250,8 @@ def identify(raw, encoder=None, adaptive_rules=False):
         kind = "chair" if chair else "unknown"
         if not chair:
             evidence["reason"] = "insufficient evidence for a requested object class"
+        if trials:
+            evidence["partition_trials"] = trials
         evidence["inside_floor"] = inside
         instance = add(
             kind, [(i, "body") for i in group], "room-1" if inside else None, evidence

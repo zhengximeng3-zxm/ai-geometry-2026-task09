@@ -1,0 +1,4563 @@
+[
+  {
+    "case": "chair-yaw-15",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1446,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-15",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1249,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-15",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1234,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-45",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1195,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-45",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1259,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-45",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1353,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-90",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1298,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-90",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1402,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-90",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1351,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-160",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1253,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-160",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1234,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "chair-yaw-160",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1247,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-0",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1214,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-0",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1277,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-0",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.127,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-10",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1302,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-10",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1249,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-10",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1221,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-45",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1238,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-45",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1254,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-45",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1214,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-80",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1254,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-80",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1232,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-80",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1224,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-90",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1339,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-90",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1331,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "door-angle-90",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1323,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.25",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.1549,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.25",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1599,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.25",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1585,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.08",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.1595,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.08",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1559,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.08",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1858,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.02127599999999999,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.02127599999999999,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.05",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.1574,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.05",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1625,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.05",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1867,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.011736999999999997,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.011736999999999997,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.04",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.1265,
+    "correct_instances": 8,
+    "expected_instances": 9,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.04",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1598,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.04",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1865,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.01610700000000001,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.01610700000000001,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.02",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.127,
+    "correct_instances": 8,
+    "expected_instances": 9,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.02",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1579,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-chairs-gap-0.02",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1884,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.021595000000000003,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              6
+            ],
+            [
+              8
+            ]
+          ],
+          "weakest_margin": 0.06098899999999999,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              6,
+              8
+            ]
+          ],
+          "weakest_margin": 0.021595000000000003,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1411,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1242,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1243,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.02",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1193,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.02",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1202,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.02",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1545,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": 0.017696000000000017,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.04",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1263,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.04",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1472,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.04",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1658,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": 0.017138999999999988,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.06",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1635,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.9867,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "detached-back-0.06",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1367,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.06",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1561,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": 0.016673999999999994,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.08",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1552,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.9867,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "detached-back-0.08",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1231,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.08",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1527,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": 0.014443000000000011,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "detached-back-0.12",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1508,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.9867,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "detached-back-0.12",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1543,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.9867,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "detached-back-0.12",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.153,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.9867,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.02",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.127,
+    "correct_instances": 7,
+    "expected_instances": 9,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.02",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1601,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.02",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1894,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.047374,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.01533699999999999,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.047374,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.01533699999999999,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.04",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.1283,
+    "correct_instances": 8,
+    "expected_instances": 9,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.04",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1636,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.04",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1823,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.047374,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.02172199999999999,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.047374,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.02172199999999999,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.08",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.153,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.08",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1577,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "two-fragmented-0.08",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1831,
+    "correct_instances": 9,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.047374,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.029735999999999985,
+          "valid": true,
+          "selected": false
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.047374,
+          "valid": true,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              24,
+              25,
+              26
+            ]
+          ],
+          "weakest_margin": 0.029735999999999985,
+          "valid": true,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "chair"
+    ]
+  },
+  {
+    "case": "grounded-back-0.02",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1222,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.98293,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown"
+    ]
+  },
+  {
+    "case": "grounded-back-0.02",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1472,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.98293,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "grounded-back-0.02",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1489,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.98293,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown"
+    ]
+  },
+  {
+    "case": "grounded-back-0.06",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1492,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.98293,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "grounded-back-0.06",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1484,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.98293,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "grounded-back-0.06",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1825,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.98293,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              7,
+              8,
+              9,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "room-6x5",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1221,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "room-6x5",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1211,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "room-6x5",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1204,
+    "correct_instances": 8,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 1.0,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ]
+  },
+  {
+    "case": "room-8x7",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.124,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.97699,
+    "host_walls_correct": 2,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "window",
+      "picture frame",
+      "chair",
+      "unknown"
+    ]
+  },
+  {
+    "case": "room-8x7",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.122,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.97699,
+    "host_walls_correct": 2,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              17
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              12,
+              13,
+              14,
+              15,
+              17
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": true,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "window",
+      "picture frame",
+      "chair",
+      "unknown"
+    ]
+  },
+  {
+    "case": "room-8x7",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1534,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.97699,
+    "host_walls_correct": 2,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              8,
+              9,
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": 0.012968000000000007,
+          "valid": true,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              12,
+              13,
+              14
+            ],
+            [
+              15,
+              17
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": false
+        },
+        {
+          "groups": [
+            [
+              12,
+              13,
+              14,
+              15,
+              17
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "window",
+      "picture frame",
+      "chair",
+      "unknown"
+    ]
+  },
+  {
+    "case": "room-9x8",
+    "method": "legacy",
+    "expected": 8,
+    "error": "No enclosing wall candidates"
+  },
+  {
+    "case": "room-9x8",
+    "method": "geometry-partition",
+    "expected": 8,
+    "error": "No enclosing wall candidates"
+  },
+  {
+    "case": "room-9x8",
+    "method": "hybrid",
+    "expected": 8,
+    "error": "No enclosing wall candidates"
+  },
+  {
+    "case": "freestanding-tall-cabinet",
+    "method": "legacy",
+    "expected": 9,
+    "seconds": 0.1587,
+    "correct_instances": 8,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.96811,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "door"
+    ]
+  },
+  {
+    "case": "freestanding-tall-cabinet",
+    "method": "geometry-partition",
+    "expected": 9,
+    "seconds": 0.1627,
+    "correct_instances": 8,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.96811,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "door"
+    ]
+  },
+  {
+    "case": "freestanding-tall-cabinet",
+    "method": "hybrid",
+    "expected": 9,
+    "seconds": 0.1684,
+    "correct_instances": 8,
+    "expected_instances": 9,
+    "predicted_instances": 9,
+    "surface_accuracy": 0.96811,
+    "host_walls_correct": 3,
+    "chair_room_correct": true,
+    "furniture_output": [
+      "chair"
+    ],
+    "chair_partition_exact": true,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "door",
+      "window",
+      "picture frame",
+      "chair"
+    ],
+    "last_object_assigned": [
+      "door"
+    ]
+  },
+  {
+    "case": "world-roll-5",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.193,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 10,
+    "surface_accuracy": 0.97177,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "world-roll-5",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1901,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 10,
+    "surface_accuracy": 0.97177,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "world-roll-5",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1899,
+    "correct_instances": 7,
+    "expected_instances": 8,
+    "predicted_instances": 10,
+    "surface_accuracy": 0.97177,
+    "host_walls_correct": 3,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "door",
+      "window",
+      "picture frame",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "world-roll-15",
+    "method": "legacy",
+    "expected": 8,
+    "error": "No horizontal floor candidate"
+  },
+  {
+    "case": "world-roll-15",
+    "method": "geometry-partition",
+    "expected": 8,
+    "error": "No horizontal floor candidate"
+  },
+  {
+    "case": "world-roll-15",
+    "method": "hybrid",
+    "expected": 8,
+    "error": "No horizontal floor candidate"
+  },
+  {
+    "case": "world-roll-90",
+    "method": "legacy",
+    "expected": 8,
+    "seconds": 0.1309,
+    "correct_instances": 2,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.35819,
+    "host_walls_correct": 0,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "world-roll-90",
+    "method": "geometry-partition",
+    "expected": 8,
+    "seconds": 0.1247,
+    "correct_instances": 2,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.35819,
+    "host_walls_correct": 0,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              1,
+              2,
+              3,
+              5,
+              7
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              12,
+              13
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "case": "world-roll-90",
+    "method": "hybrid",
+    "expected": 8,
+    "seconds": 0.1238,
+    "correct_instances": 2,
+    "expected_instances": 8,
+    "predicted_instances": 8,
+    "surface_accuracy": 0.35819,
+    "host_walls_correct": 0,
+    "chair_room_correct": false,
+    "furniture_output": [
+      "unknown"
+    ],
+    "chair_partition_exact": false,
+    "trials": [
+      [
+        {
+          "groups": [
+            [
+              1,
+              2,
+              3,
+              5,
+              7
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              10,
+              11
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ],
+      [
+        {
+          "groups": [
+            [
+              12,
+              13
+            ]
+          ],
+          "weakest_margin": null,
+          "valid": false,
+          "selected": true
+        }
+      ]
+    ],
+    "outputs": [
+      "floor",
+      "wall",
+      "wall",
+      "wall",
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  }
+]

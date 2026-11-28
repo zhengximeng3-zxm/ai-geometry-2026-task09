@@ -36,7 +36,10 @@ def main():
         page = browser.new_page(
             viewport={"width": 1280, "height": 720}, device_scale_factor=1
         )
-        pages = {"original": out / "room.html"}
+        pages = {
+            "original": out / "room.html",
+            "crowded": out / "crowded" / "room.html",
+        }
         for name, raw, _, _ in fixtures(args.input):
             if name in ["pedestal-chair", "shelf", "rigid-shuffle", "independent-wide"]:
                 folder = temp / name
@@ -130,6 +133,16 @@ def main():
                 "测试范围为单层、水平地板的矩形房间。新房型和真实扫描仍需独立评测。",
             ),
         ]
+        steps.insert(
+            3,
+            (
+                "crowded",
+                "chair",
+                False,
+                None,
+                "两把椅子仅隔 2 厘米。左右两组和合并一组分别送入 OpenShape；右栏显示最弱组的分差。",
+            ),
+        )
         proc = subprocess.Popen(
             [
                 "ffmpeg",

@@ -1,0 +1,17 @@
+[
+  {
+    "case": "merged-neutral",
+    "same_world_triangles": true,
+    "same_classes_regions_parts_hosts": true
+  },
+  {
+    "case": "misleading-metadata",
+    "same_world_triangles": true,
+    "same_classes_regions_parts_hosts": true
+  },
+  {
+    "case": "random-regroup-hierarchy",
+    "same_world_triangles": true,
+    "same_classes_regions_parts_hosts": true
+  }
+]

@@ -137,10 +137,13 @@ def frame(tris):
         raise ValueError("No horizontal floor candidate")
     floor = tris[max(floors, key=lambda it: it[0])[1]]
     pts = floor.reshape(-1, 3)[:, [0, 2]]
+    pts = np.unique(pts, axis=0)
     hull = pts[ConvexHull(pts).vertices]
     edges = np.roll(hull, -1, axis=0) - hull
     axis = edges[np.argmax(np.linalg.norm(edges, axis=1))]
     axis = axis / np.linalg.norm(axis)
+    if axis[np.argmax(np.abs(axis))] < 0:
+        axis = -axis
     rot = np.array([[axis[0], 0, -axis[1]], [0, 1, 0], [axis[1], 0, axis[0]]])
     origin = box(floor)[0]
     rel = (tris - origin) @ rot
